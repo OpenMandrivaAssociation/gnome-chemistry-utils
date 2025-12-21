@@ -12,6 +12,11 @@ License:	LGPLv2+
 Group:		Sciences/Chemistry
 Url:		https://www.nongnu.org/gchemutils/
 Source0:	http://download.savannah.nongnu.org/releases/gchemutils/%{api}/%{name}-%{version}.tar.xz
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	bodr
 BuildRequires:	chemical-mime-data
 BuildRequires:	chrpath
