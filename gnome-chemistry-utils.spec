@@ -7,7 +7,7 @@
 Summary:	Backend for Gnome chemistry applications
 Name:		gnome-chemistry-utils
 Version:	0.14.5
-Release:	2
+Release:	3
 License:	LGPLv2+
 Group:		Sciences/Chemistry
 Url:		https://www.nongnu.org/gchemutils/
